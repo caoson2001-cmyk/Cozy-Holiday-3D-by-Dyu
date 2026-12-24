@@ -23,8 +23,8 @@
   </defs>
   <rect width="1200" height="340" rx="28" fill="#FAF9FC"/>
   <rect width="1200" height="340" rx="28" fill="url(#paper)"/>
-  <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="80" y="192" font-family="Georgia, serif" font-size="52" letter-spacing="-1" fill="#312d3c">
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="80" y="188" font-size="54" letter-spacing="-1" fill="#312d3c">
       Chúc Na <tspan fill="#9c6897" font-style="italic">giáng sinh vui vẻ</tspan>
     </text>
   </g>
@@ -56,9 +56,4 @@
         <circle cx="119" cy="148" r="9" fill="#e89858" stroke="none"/>
         <path fill="#ce5864" d="M103 111Q130 122 161 111L158 127Q130 133 105 126Z"/>
         <path fill="none" stroke="#ffdfb6" d="M106 120Q130 126 158 120"/>
-        <path fill="#f4ece4" d="M93 93L96 63Q99 56 118 75Q131 72 145 75Q166 56 168 65L171 94Q183 120 132 120Q81 120 93 93Z"/>
-        <path fill="#e89858" stroke="none" d="M145 77Q165 59 166.5 65L169.5 94Q150 98 145 77"/>
-      </g>
-    </g>
-  </g>
-</svg>
+        <path fill="#f4ece4" d="M93 93L96 6
